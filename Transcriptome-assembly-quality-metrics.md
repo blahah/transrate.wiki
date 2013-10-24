@@ -1,8 +1,8 @@
 ## Contents
-   1. [contig metrics](https://github.com/Blahah/transrate#contig-metrics)
-   2. [read mapping metrics](https://github.com/Blahah/transrate#read-mapping-metrics)
-   3. [comparative metrics](https://github.com/Blahah/transrate#comparative-metrics)
-
+   1. [contig metrics](https://github.com/Blahah/transrate/wiki/Transcriptome-assembly-quality-metrics#contig-metrics)
+   2. [read mapping metrics](https://github.com/Blahah/transrate/wiki/Transcriptome-assembly-quality-metrics#read-mapping-metrics)
+   3. [comparative metrics](https://github.com/Blahah/transrate/wiki/Transcriptome-assembly-quality-metrics#comparative-metrics)
+   4. [total assembly score](https://github.com/Blahah/transrate/wiki/Transcriptome-assembly-quality-metrics#total-assembly-score)
 
 ### Contig metrics
 
@@ -74,4 +74,6 @@ A total assembly score is calculated from the metrics. It takes into account:
 - the **proportion of the reference sequences having reciprocal best hits** ('rhr')
 - the **mean ratio of alignment length to references sequence length** ('ohr')
 
-The score is produced by taking the euclidean distance from the point [0, 0] of the assembly score described by the formula (**good**, **rhr** \* **ohr**)
+The score is produced by taking the euclidean distance from the point [0, 0] of the assembly score described by the formula:
+
+ (**good**, **rhr** \* **ohr**)
