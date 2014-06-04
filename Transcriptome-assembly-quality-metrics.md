@@ -6,11 +6,11 @@
 
 ### Contig metrics
 
-Contig metrics are measures based entirely on analysing the set of contigs themselves. At the moment, these are all related to the distribution of contig lengths and base content.
+Contig metrics are measures based entirely on analysing the set of contigs themselves.
 
-These are informative, but are only weakly useful for judging assembly quality. For most of these metrics, we don't know what the optimum is, although we can recognise extremely bad values. For example, an extremely small (\<1,000) or extremely large (\>500,000) number of contigs is biologically implausible for most organisms, and therefore suggests a problem with the assembly.
+These are informative, but are only weakly useful for judging assembly quality. For most of these metrics, we don't know what the optimum is, although we can recognise extremely bad values. For example, an extremely small (\<10,000) or extremely large (\>100,000) number of contigs is biologically implausible for most organisms, and therefore suggests a problem with the assembly.
 
-These metrics should therefore be used only as a quick, crude way of detecting major problems with the assembly.
+These metrics should therefore be used only as a quick, crude way of detecting major problems with the assembly, or with an individual contig.
 
 | name          | explanation  |
 | ------------- |:-------------|
