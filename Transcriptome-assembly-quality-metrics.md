@@ -23,6 +23,10 @@ A transcriptome assembly that perfectly models the real set of transcripts will 
 
 That leaves us with a choice: we could optimise for a transcriptome model that best matches the absolute truth, or we could optimise for one that best allows us to answer the biological question at hand. The choice affects which metrics are important, and is affected by what we want the transcriptome for.
 
+In general, if you are generating a transcriptome for a single experiment to answer a single question and you are unlikely to use the transcriptome again for anything afterwards, you should optimise for the question at hand.
+
+However, in most cases, a research group will perform transcriptome sequencing and assembly for a specific experiment - say, differential expression between two conditions - but the assembly will be useful for a multitude of other things afterwards. The fact that an assembly is a model of the set of transcripts makes it a suitable dataset for asking all sorts of questions (e.g. about transcript expression, sequence, structure, or evolution). In these cases, you should optimise for the best reconstruction of the true transcriptome.
+
 ## The metrics
    1. [contig metrics](https://github.com/Blahah/transrate/wiki/Transcriptome-assembly-quality-metrics#contig-metrics)
    2. [read mapping metrics](https://github.com/Blahah/transrate/wiki/Transcriptome-assembly-quality-metrics#read-mapping-metrics)
