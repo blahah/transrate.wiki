@@ -10,7 +10,37 @@ Contig metrics are measures based entirely on analysing the set of contigs thems
 
 These are informative, but are only weakly useful for judging assembly quality. For most of these metrics, we don't know what the optimum is, although we can recognise extremely bad values. For example, an extremely small (\<10,000) or extremely large (\>100,000) number of contigs is biologically implausible for most organisms, and therefore suggests a problem with the assembly.
 
-These metrics should therefore be used only as a quick, crude way of detecting major problems with the assembly, or with an individual contig.
+These metrics should therefore be used only as a quick, crude way of detecting major problems with the assembly.
+
+Transrate will output a set of contig metrics that looks like this:
+
+```
+Contig metrics:
+-----------------------------------
+n seqs                       147600
+smallest                         83
+largest                        8133
+n bases                    69200630
+mean len                     447.77
+n under 200                   23838
+n over 1k                     12804
+n over 10k                        0
+n with orf                    24771
+mean orf percent              64.33
+n90                             276
+n70                             441
+n50                             670
+n30                            1021
+n10                            1878
+gc                             0.44
+gc skew                        -0.0
+at skew                        0.01
+cpg ratio                      0.56
+bases n                      178748
+proportion n                    0.0
+linguistic complexity           0.1
+Contig metrics done in 148.810971135 seconds
+```
 
 | name          | explanation  |
 | ------------- |:-------------|
@@ -21,7 +51,16 @@ These metrics should therefore be used only as a quick, crude way of detecting m
 | mean_len | the mean length of the contigs |
 | n > 1k | the number of contigs greater than 1,000 bases long |
 | n > 10k | the number of contigs greater than 10,000 bases long |
+| n with orf | the number of contigs that had an open reading frame |
+| mean orf percent | the mean percent of the contig covered by an ORF |
 | nX | the largest contig size at which at least X% of bases are contained in contigs at least this length |
+| gc | % of bases that are G or C |
+| gc skew | http://en.wikipedia.org/wiki/GC_skew |
+| at skew | see GC skew |
+| cpg ratio | count of CpG sites relative to expected number |
+| bases n | the number of bases that are N |
+| proportion n | the proportion of bases that are N |
+| linguistic complexity | the total [linguistic complexity](http://en.wikipedia.org/wiki/Linguistic_sequence_complexity) of the assembly |
 
 ### Read mapping metrics
 
